@@ -1,0 +1,107 @@
+/* ===== GLOBAL ===== */
+body{
+  margin:0;
+  font-family: 'Segoe UI';
+  background:#eef1f6;
+}
+
+/* ===== NAVBAR ===== */
+.nav{
+  background:#0e0e0e;
+  color:white;
+  padding:14px 20px;
+
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.nav a{
+  color:white;
+  text-decoration:none;
+  margin-left:15px;
+  font-size:14px;
+}
+
+/* ===== HERO ===== */
+.hero{
+  background: linear-gradient(135deg,#000,#0d3bff);
+  color:white;
+  padding:60px 20px;
+  text-align:center;
+}
+
+.hero h1{
+  margin:0;
+  letter-spacing:1px;
+}
+
+.hero p{
+  opacity:0.9;
+}
+
+/* ===== BUTTON ===== */
+.btn{
+  background:#0066ff;
+  color:white;
+  border:none;
+  padding:10px;
+  width:100%;
+  border-radius:8px;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#004ecc;
+}
+
+/* ===== GRID ===== */
+.grid{
+  display:grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap:15px;
+  padding:15px;
+}
+
+/* ===== CARD ===== */
+.card{
+  background:white;
+  padding:12px;
+  border-radius:12px;
+
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+}
+
+/* ===== SECTIONS ===== */
+h2{
+  margin-left:15px;
+}
+
+/* ===== WHY ===== */
+.why{
+  background:white;
+  margin:15px;
+  padding:15px;
+  border-radius:12px;
+}
+
+/* ===== FOOTER ===== */
+.footer{
+  background:black;
+  color:white;
+  text-align:center;
+  padding:15px;
+}
+
+/* MOBILE */
+@media(max-width:600px){
+  .hero{
+    padding:30px 10px;
+  }
+}

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Demo E-Commerce</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<div class="nav">
+  <div>🛒 Vertex Store</div>
+
+  <div>
+    <a href="/">Home</a>
+    <a href="/cart">Cart</a>
+    <a href="/admin">Admin</a>
+  </div>
+</div>
+
+<!-- HERO SECTION -->
+<div class="hero">
+  <h1>Welcome to Vertex Store</h1>
+
+  <p>
+   Best quality products at affordable prices.  
+   Trusted by 5000+ happy customers.
+  </p>
+
+  <a href="#shop">
+    <button class="btn">Start Shopping</button>
+  </a>
+</div>
+
+<!-- CATEGORIES -->
+<h2 style="padding:10px">Shop By Category</h2>
+
+<div class="grid">
+
+ <div class="card">📱 Mobile Accessories</div>
+ <div class="card">👕 Clothing</div>
+ <div class="card">👟 Shoes</div>
+ <div class="card">🛒 Grocery</div>
+
+</div>
+
+<!-- PRODUCTS -->
+<h2 id="shop" style="padding:10px">
+ Featured Products
+</h2>
+
+<div id="productGrid" class="grid"></div>
+
+<!-- WHY US -->
+<div class="why">
+
+ <h2>Why Buy From Us?</h2>
+
+ <p>✅ Cash on Delivery</p>
+ <p>✅ Easy Returns</p>
+ <p>✅ Fast Delivery</p>
+ <p>✅ Genuine Products</p>
+
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+
+ <p>© 2025 Vertex Store</p>
+
+ <p>
+   Contact: 9241660678  
+ </p>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/products.js') }}"></script>
+<script src="{{ url_for('static', filename='js/cart.js') }}"></script>
+
+</body>
+</html>
